@@ -1,6 +1,8 @@
+
+
 ## Setup
 
-1. Get you API KEY form openai.com
+1. Get your API KEY from openai.com
 2. Create a file called `.env` and put your API KEY in it
 
 ```bash
